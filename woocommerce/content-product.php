@@ -11,6 +11,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 global $product;
 
+// Ensure $product object is populated when in custom loop
+if ( empty( $product ) ) {
+	$product = wc_get_product( get_the_ID() );
+}
+
 if ( empty( $product ) || ! $product->is_visible() ) {
 	return;
 }
