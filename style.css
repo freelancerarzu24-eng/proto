@@ -1,0 +1,18 @@
+/*
+Theme Name: Organic Grocery
+Theme URI: https://example.com/organic-grocery
+Author: Jules Developer
+Author URI: https://example.com
+Description: A custom, lightweight, WooCommerce-ready WordPress theme for grocery and organic food stores built with PHP, HTML5, CSS3, and vanilla JS.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: organic-grocery
+Tags: e-commerce, custom-menu, featured-images, flexible-header, footer-widgets, full-width-template, translation-ready
+*/
+
+/*
+ * NOTE FOR CLIENT / DEVELOPER:
+ * CLIENT EDITABLE: Customize site title, logo, header settings, customizer fields in WP Admin.
+ * DEVELOPER NOTE: Core style overrides and theme layout styles are loaded from assets/css/style.css.
+ */
